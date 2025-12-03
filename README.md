@@ -19,7 +19,7 @@ A ferramenta centraliza mais de 20 comandos dispersos do Windows em um dashboard
 * **Spooler Fix:** Reinício rápido do serviço de impressão travado.
 * **Health Check:** Monitoramento de serviços críticos (Windows Update, Defender, etc).
 
-### ⚡ Performance e Otimização
+### Performance e Otimização
 * **Tuning de Energia:** Ativação forçada do plano de Alto Desempenho.
 * **Otimização de Storage:** Execução de TRIM (SSD) ou Desfragmentação (HDD).
 * **Windows Update Fix:** Limpeza de cache de atualizações corrompidas (`SoftwareDistribution`).
@@ -46,4 +46,5 @@ A ferramenta centraliza mais de 20 comandos dispersos do Windows em um dashboard
 Caso a execução de scripts esteja bloqueada no seu ambiente, utilize o comando abaixo para executar sem alterar a política global de segurança:
 
 ```powershell
+
 powershell -ExecutionPolicy Bypass -File .\WinSupport-Tool.ps1
